@@ -166,7 +166,8 @@ def page_home():
             st.markdown(text)
             st.page_link(page, label=label, icon=":material/arrow_forward:")
     st.caption("このほか、アプリのコードで async / await が使えるようになりました（v1.64）。"
-               "v1.66 から Python 3.11 以上が必要です。")
+               "v1.66 から Python 3.11 以上が必要です。"
+               "v1.67 で既定のテーマが新しくなり、入力欄とサイドバーの枠線が既定で出るようになりました。")
 
     st.subheader("バージョン表記の見方")
     st.markdown(f"""
