@@ -61,7 +61,7 @@ def data_metric():
 
 
 def data_json():
-    st.json({"library": "Streamlit", "version": "1.66", "ok": True,
+    st.json({"library": "Streamlit", "version": "1.68", "ok": True,
              "widgets": ["dataframe", "data_editor", "pagination"]})
 
 
