@@ -1,0 +1,17 @@
+/* 「4. CSS」で st.html から読み込む CSS。狙うのは、key を付けたときに付く st-key- で始まるクラスだけ */
+.st-key-hero {
+  background: #0f766e;
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+}
+.st-key-hero * {
+  color: #ffffff;
+}
+.st-key-kpi-sales,
+.st-key-kpi-orders,
+.st-key-kpi-rate {
+  background: #ffffff;
+  border-left: 4px solid #0f766e;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}

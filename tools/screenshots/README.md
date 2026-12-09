@@ -41,3 +41,18 @@ python tools/screenshots/sync_sizes.py ../ui-memo
 - 同じ版・同じテーマなら、撮り直しても画像はほぼ同じになる（1.66.1 で確かめたところ、46枚中44枚が完全に一致）。グラフ（`st.line_chart` などの Vega 系）だけは、読み込みのたびに軸の位置が数ピクセルずれることがある
 - 新しいウィジェットの場面を足すときは、`app.py` に `<カテゴリ>_<名前>()` を書く（`shoot.py` が自動で拾う）。操作が要る場面は `shoot.py` の `prepare()` に追記する
 - `out/` は git に入れない
+
+## 見た目の変え方の5段階（design/）
+
+ui-memo の `/categories/streamlit/design` に載せる5枚は、別のアプリ `design/app.py` で撮る。
+既定のテーマと、自分で決めたテーマを並べるため、起動するフォルダを分けている（そのフォルダの `.streamlit/config.toml` が読まれる）。
+
+```bash
+cd tools/screenshots/design/plain  && streamlit run ../app.py --server.port 8611 --server.headless true   # 1 既定
+cd tools/screenshots/design/themed && streamlit run ../app.py --server.port 8612 --server.headless true   # 2〜5
+python tools/screenshots/design/shoot.py   # → tools/screenshots/out/design/*.png
+```
+
+ui-memo には WebP（品質 90）にして `public/images/streamlit/design/` に置く。
+
+- `design/style.css` には `<` を書かない（コメントの中でも）。`st.html` で読み込んだ CSS に `<` があると、その CSS が丸ごと効かなくなる（1.68.0 で確認）

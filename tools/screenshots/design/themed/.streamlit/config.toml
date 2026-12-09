@@ -1,0 +1,12 @@
+# ui-memo.com の /categories/streamlit/design「2. テーマ」で載せている設定。
+# この設定で撮る場面は、このフォルダから起動する（../README は design/app.py の冒頭）。
+[theme]
+base = "light"
+primaryColor = "#0f766e"
+backgroundColor = "#f6f8f7"
+secondaryBackgroundColor = "#e3ece8"
+textColor = "#1f2d2a"
+borderColor = "#c3d3cd"
+baseRadius = "0.75rem"
+buttonRadius = "full"
+chartCategoricalColors = ["#0f766e", "#b45309", "#64748b"]
